@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Unbeatable Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Unbeatable Tic Tac Toe</h1>
+
+      <div id="symbol-selection" class="controls">
+        <p>Choose your symbol:</p>
+        <button id="choose-x">X</button>
+        <button id="choose-o">O</button>
+      </div>
+
+      <div class="controls">
+        <p>Choose level:</p>
+        <button id="easy-btn">Easy</button>
+        <button id="hard-btn">Hard</button>
+      </div>
+
+      <div id="game-board">
+        <div class="box" id="0"></div>
+        <div class="box" id="1"></div>
+        <div class="box" id="2"></div>
+        <div class="box" id="3"></div>
+        <div class="box" id="4"></div>
+        <div class="box" id="5"></div>
+        <div class="box" id="6"></div>
+        <div class="box" id="7"></div>
+        <div class="box" id="8"></div>
+      </div>
+
+      <h2 id="message"></h2>
+      <button id="restart-btn" style="display: none">Restart Game</button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

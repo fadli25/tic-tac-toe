@@ -1,0 +1,98 @@
+/* Global styles */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #f6d365, #fda085);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.controls p {
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 15px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+#easy-btn {
+  background-color: #6ab04c;
+  color: white;
+}
+#hard-btn {
+  background-color: #eb4d4b;
+  color: white;
+}
+#choose-x,
+#choose-o {
+  background-color: #2980b9;
+  color: white;
+}
+#restart-btn {
+  background-color: #f39c12;
+  color: white;
+  margin-top: 20px;
+}
+
+/* Game board */
+#game-board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  grid-gap: 10px;
+  justify-content: center;
+  margin: 20px auto;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: #ecf0f1;
+  border: 2px solid #2c3e50;
+  font-size: 48px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+  user-select: none;
+}
+
+.box:hover {
+  background-color: #dfe6e9;
+  transform: scale(1.05);
+}
+
+.box.win {
+  background-color: #ffdd59;
+  color: #e74c3c;
+}
+
+h2 {
+  color: #2c3e50;
+  margin-top: 20px;
+}
